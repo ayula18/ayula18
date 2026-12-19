@@ -1,0 +1,37 @@
+# Updates the commit count on the frog card from my public contribution graph.
+# Runs four times a day and only commits when the number has changed.
+name: feed the frog
+
+on:
+  schedule:
+    - cron: "41 1,7,13,19 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - frog/frog.py
+      - .github/workflows/frog.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: frog
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: redraw the card
+        run: python3 frog/frog.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: save it if the number changed
+        run: |
+          git add frog/frog.svg
+          if git diff --cached --quiet; then echo "same number as before"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "feed the frog"
+          git push

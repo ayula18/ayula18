@@ -1,12 +1,15 @@
 <a href="https://www.linkedin.com/in/ayuula18/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayula18/ayula18/main/machine/dark.svg">
-    <img alt="A patent-style drawing of a machine for turning strangers into meetings, by Ayush Lahoti, GTM engineer at Reo.Dev. Strangers drop onto a conveyor belt, a green frog eats the ones who aren't a fit, a box works out who the rest are, a phone says hello, and they land in a calendar. It runs on my commits." src="https://raw.githubusercontent.com/ayula18/ayula18/main/machine/light.svg" width="880">
-  </picture>
+  <img alt="I turn signals into pipeline. A green frog snaps a company and its buying signals out of the air: acme.dev, just raised, hiring in sales, champion moved jobs. They fill up Enrichment, then Intent Signals, then the AI SDR writes an email from them, and it becomes Pipeline. Ayush Lahoti, GTM Engineer at Reo.Dev." src="https://raw.githubusercontent.com/ayula18/ayula18/main/frog/frog.svg" width="860">
 </a>
 
-**The machine is real.** It's four tools I built for the GTM team at [Reo.Dev](https://www.reo.dev): one picks who's worth talking to, one does the research and writes the first message, one tells you what to say when they pick up, and one checks if any of it worked. The frog is me.
+**What I build at [Reo.Dev](https://www.reo.dev)**
 
-**Out in the open:** [automations I've built](https://workflows-livid.vercel.app), [a framework for product tradeoffs](https://product-framework.vercel.app)
+**Enrichment:** Raw domain in, full picture out. ICP fit, size, funding, tech stack, open source, likely buyers.
 
-**Want to be in the calendar?** [LinkedIn](https://www.linkedin.com/in/ayuula18/)
+**Intent Signals:** 11 of them. Funding, new GTM hires, champions changing jobs, competitor tools, site visits and more.
+
+**AI SDR:** Researches the account, writes the email and LinkedIn copy with sources, pushes the campaign out.
+
+**Pipeline:** Ranks accounts, hands them to SDRs every week, shows which messages are landing.
+
+Also scrapers, site scanners, cold call briefs and a lot of dashboards. [Come talk GTM](https://www.linkedin.com/in/ayuula18/)
